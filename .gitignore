@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+.idea/
+api/config.local.php
+api/storage/documents/**
+!api/storage/documents/.gitkeep
