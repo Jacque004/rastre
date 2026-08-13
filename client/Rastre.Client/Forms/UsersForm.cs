@@ -153,9 +153,9 @@ internal sealed class UsersForm : Form
             _toast.ShowToast("Tous les champs marqués * sont obligatoires.", true);
             return;
         }
-        if (_password.Text.Length < 6)
+        if (_password.Text.Length < 8)
         {
-            _toast.ShowToast("Mot de passe trop court (minimum 6 caractères).", true);
+            _toast.ShowToast("Mot de passe trop court (minimum 8 caractères).", true);
             return;
         }
 
